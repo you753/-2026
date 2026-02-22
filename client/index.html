@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>المحاسب الأعظم - بوابة سوق البدو</title>
+    <meta name="description" content="نظام محاسبة احترافي متكامل لإدارة المبيعات والمشتريات والمخزون والعملاء" />
+    
+    <!-- Preconnect to external fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    </noscript>
+    <style>
+      * {
+        font-synthesis: none;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        box-sizing: border-box;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Cairo', 'Tahoma', 'Arial Unicode MS', sans-serif;
+        direction: rtl;
+        background-color: #F5F7FA;
+        color: #1E293B;
+        min-height: 100vh;
+      }
+      .arabic-content {
+        font-family: 'Amiri', 'Cairo', 'Tahoma', 'Arial Unicode MS', sans-serif !important;
+        direction: rtl !important;
+        unicode-bidi: bidi-override !important;
+        text-align: right !important;
+        line-height: 1.6 !important;
+      }
+      #root {
+        min-height: 100vh;
+        background-color: #F5F7FA;
+      }
+    </style>
+  </head>
+  <body dir="rtl">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <!-- jsPDF Library for PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  </body>
+</html>
